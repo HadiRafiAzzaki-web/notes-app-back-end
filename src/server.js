@@ -3,8 +3,8 @@ import cors from 'cors';
 import router from './routes.js';
 
 const app = express();
-const port = 3000;
-const host = process.env.NODE_ENV !== 'production' ? 'localhost' : '0.0.0.';
+const port = process.env.PORT || 3000;
+const host = process.env.NODE_ENV !== 'production' ? 'localhost' : '0.0.0.0';
 
 app.use(cors({
   origin: '*',
